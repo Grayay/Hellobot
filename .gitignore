@@ -1,0 +1,13 @@
+.env
+session/
+*.session
+*.session-journal
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+*.log
+telegram_qr_login.png
